@@ -1,0 +1,23 @@
+{
+  "name": "maintai",
+  "version": "1.0.0",
+  "description": "MaintAI – Intelligent Software Maintenance Request Prioritization and Scheduling System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/seed.js",
+    "build": "cd frontend && npm run build",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "maintenance",
+    "scheduling",
+    "priority-engine",
+    "fullstack",
+    "ai-assistant"
+  ],
+  "author": "MaintAI Engineering Team",
+  "license": "ISC"
+}
